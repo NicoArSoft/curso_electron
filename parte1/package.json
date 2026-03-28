@@ -1,0 +1,14 @@
+{
+  "name": "parte1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Niko",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^41.0.4"
+  }
+}
